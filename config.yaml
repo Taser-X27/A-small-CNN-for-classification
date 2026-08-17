@@ -1,0 +1,48 @@
+# float32 baseline 训练配置
+experiment:
+  seed: 42
+  output_dir: results/gapcnn
+
+# 可选：baseCNN 或 GAPcnn
+model:
+  name: GAPcnn
+
+data:
+  root: NEU-DET
+  split_output_dir: splits
+  sample_figure: figures/class_samples.png
+  samples_per_class: 2
+  image_size: 128
+  batch_size: 64
+  num_workers: 0
+
+training:
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  device: mps
+
+latency:
+  warmup_runs: 30
+  measured_runs: 200
+  budget_ms: 15.0
+
+evaluation:
+  checkpoint: results/gapcnn/best_float32_model.pt
+  output_dir: results/gapcnn/evaluation
+
+# float32 ONNX 导出与验证配置
+onnx:
+  checkpoint: results/gapcnn/best_float32_model.pt
+  output_path: results/gapcnn/gapcnn_float32.onnx
+  report_path: results/gapcnn/onnx_report.json
+  opset_version: 17
+  input_name: images
+  output_name: logits
+
+# ONNX Runtime 静态 INT8 量化配置；校准图像仅来自训练集
+quantization:
+  float32_model: results/gapcnn/gapcnn_float32.onnx
+  int8_model: results/gapcnn/gapcnn_int8.onnx
+  report_path: results/gapcnn/int8_report.json
+  calibration_samples_per_class: 30

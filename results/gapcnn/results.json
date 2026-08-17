@@ -1,0 +1,17 @@
+{
+  "model": "GAPcnn",
+  "dtype": "float32",
+  "best_epoch": 16,
+  "best_validation_accuracy": 0.9861111111111112,
+  "test_loss": 0.06015040344662136,
+  "test_accuracy": 0.9916666666666667,
+  "worst_class": "pitted_surface",
+  "worst_class_recall": 0.95,
+  "parameters": 315622,
+  "model_size_kb": 1245.9892578125,
+  "latency_conditions": "PyTorch CPU, float32, single thread, batch=1",
+  "latency_median_ms": 3.1871040000623907,
+  "latency_p99_ms": 3.4313903302154345,
+  "latency_budget_ms": 15.0,
+  "verdict": "FITS"
+}

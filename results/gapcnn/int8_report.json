@@ -1,0 +1,31 @@
+{
+  "model": "GAPcnn",
+  "calibration_source": "training split only",
+  "calibration_samples_per_class": 30,
+  "calibration_samples_total": 180,
+  "test_samples": 360,
+  "float32": {
+    "path": "/Users/taserx27/Documents/env_py/pro2/results/gapcnn/gapcnn_float32.onnx",
+    "size_kb": 1233.982421875,
+    "test_accuracy": 0.9916666666666667,
+    "latency": {
+      "median_ms": 0.852625,
+      "p99_ms": 0.9425854999999999
+    }
+  },
+  "int8": {
+    "path": "/Users/taserx27/Documents/env_py/pro2/results/gapcnn/gapcnn_int8.onnx",
+    "size_kb": 321.0537109375,
+    "test_accuracy": 0.9916666666666667,
+    "latency": {
+      "median_ms": 1.2026045,
+      "p99_ms": 1.27242992
+    }
+  },
+  "accuracy_change": 0.0,
+  "prediction_agreement": 1.0,
+  "size_reduction_percent": 73.98231082986835,
+  "latency_environment": "current computer, ONNX Runtime CPU, single thread, batch=1",
+  "warmup_runs": 30,
+  "measured_runs": 200
+}

@@ -1,0 +1,23 @@
+experiment:
+  seed: 42
+  output_dir: results/gapcnn
+model:
+  name: GAPcnn
+data:
+  root: NEU-DET
+  split_output_dir: splits
+  image_size: 128
+  batch_size: 64
+  num_workers: 0
+training:
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  device: mps
+latency:
+  warmup_runs: 30
+  measured_runs: 200
+  budget_ms: 15.0
+evaluation:
+  checkpoint: results/gapcnn/best_float32_model.pt
+  output_dir: results/gapcnn/evaluation

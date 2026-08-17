@@ -1,0 +1,7 @@
+class,precision,recall,f1,support
+crazing,1.0,1.0,1.0,60
+inclusion,0.9523809523809523,1.0,0.975609756097561,60
+patches,1.0,1.0,1.0,60
+pitted_surface,1.0,0.95,0.9743589743589743,60
+rolled-in_scale,1.0,1.0,1.0,60
+scratches,1.0,1.0,1.0,60

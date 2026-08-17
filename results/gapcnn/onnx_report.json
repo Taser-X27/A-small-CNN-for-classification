@@ -1,0 +1,32 @@
+{
+  "model": "GAPcnn",
+  "precision": "float32",
+  "checkpoint": "/Users/taserx27/Documents/env_py/pro2/results/gapcnn/best_float32_model.pt",
+  "checkpoint_epoch": 16,
+  "checkpoint_validation_accuracy": 0.9861111111111112,
+  "onnx_path": "/Users/taserx27/Documents/env_py/pro2/results/gapcnn/gapcnn_float32.onnx",
+  "onnx_size_kb": 1233.982421875,
+  "opset_version": 17,
+  "input": {
+    "name": "images",
+    "shape": [
+      1,
+      1,
+      128,
+      128
+    ],
+    "type": "tensor(float)"
+  },
+  "output": {
+    "name": "logits",
+    "shape": [
+      1,
+      6
+    ],
+    "type": "tensor(float)"
+  },
+  "test_samples": 360,
+  "onnx_test_accuracy": 0.9916666666666667,
+  "pytorch_onnx_prediction_agreement": 1.0,
+  "maximum_absolute_logit_difference": 7.152557373046875e-06
+}

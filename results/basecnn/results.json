@@ -1,0 +1,17 @@
+{
+  "model": "baseCNN",
+  "dtype": "float32",
+  "best_epoch": 30,
+  "best_validation_accuracy": 0.9027777777777778,
+  "test_loss": 0.30014994541803997,
+  "test_accuracy": 0.9027777777777778,
+  "worst_class": "scratches",
+  "worst_class_recall": 0.7833333333333333,
+  "parameters": 115398,
+  "model_size_kb": 454.7744140625,
+  "latency_conditions": "PyTorch CPU, float32, single thread, batch=1",
+  "latency_median_ms": 0.653000000056636,
+  "latency_p99_ms": 0.7092269098939139,
+  "latency_budget_ms": 15.0,
+  "verdict": "FITS"
+}
